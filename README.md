@@ -3,6 +3,24 @@
 トゥーン調の筋肉ニワトリの3Dモデルです。配信・ゲーム用の軽いモデルと、アニメ描画用のモデル(動き付き2種類を含む)が入っています。
 画像テクスチャは使わず、色はすべて材質の色です。
 
+## 動画
+
+画像をクリックすると、元の画質の動画(mp4)を開けます。
+
+### お部屋デート
+
+[![お部屋デートの動画](videos/muscle_chicken_date_room.webp)](videos/muscle_chicken_date_room.mp4)
+
+### 筋肉ポーズ
+
+[![筋肉ポーズの動画](videos/muscle_chicken_debut_render.webp)](videos/muscle_chicken_debut_render.mp4)
+
+### 元の動画とモデルの比較
+
+左から、入力にしたターンテーブル動画、配信・ゲーム用モデル、ワイヤーフレームです。
+
+[![元の動画とモデルの比較](videos/compare_lite.webp)](videos/compare_lite.mp4)
+
 ## どれを開けばいい?
 
 | やりたいこと | ファイル |
@@ -33,6 +51,7 @@ output_render/
   muscle_chicken_debut_combined.blend   筋肉ポーズの動き付き(1080×1920・30fps・300コマ)
   muscle_chicken_date_room.blend        お部屋デートの動き+部屋(1920×1080・30fps・450コマ)
 scripts/                                描画と動画作りのスクリプト
+videos/                                 紹介用の動画(mp4)と、説明書に表示する軽い版(webp)
 knowhow/                                作り方の知見集と参考スクリプト
 env/blender.sh                          スクリプトからBlenderを呼ぶための入口
 RENDERING.md                            描き方・線・合成の詳しい仕様
@@ -244,7 +263,7 @@ bash scripts/115_room_video.sh
 
 作者: **tori29umai**(X: [@tori29umai](https://x.com/tori29umai))
 
-このフォルダのモデル・動き・スクリプト・文書は、すべて [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で公開しています。作者は、法律で認められる範囲で著作権などの権利を放棄しています。
+このフォルダのモデル・動き・動画・スクリプト・文書は、すべて [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) で公開しています。作者は、法律で認められる範囲で著作権などの権利を放棄しています。
 
 | 使い方 | |
 |---|---|
