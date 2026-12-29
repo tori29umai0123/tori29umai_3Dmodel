@@ -3,6 +3,31 @@
 トゥーン調の筋肉ニワトリの3Dモデルです。配信・ゲーム用の軽いモデルと、アニメ描画用のモデル(動き付き2種類を含む)が入っています。
 画像テクスチャは使わず、色はすべて材質の色です。
 
+## とりにくルーム
+
+「お部屋デート」の舞台を、人物なしで使えるようにしました。好きなアバターを置いたり、家具を動かして模様替えしたりできます。
+
+[![窓を正面に、左にソファ、右にベッドを配置したとりにくルームの広角レンダリング](images/preview/wide.webp)](images/room/wide.png)
+
+**[部屋だけをダウンロード（.blend・約5.7 MB）](https://github.com/tori29umai0123/tori29umai_3Dmodel/raw/refs/heads/main/output_render/toriniku_room.blend)**　｜　[広角画像の原寸PNG](images/room/wide.png)
+
+| 室内からの眺め | 真上から見た間取り |
+|:---:|:---:|
+| [![入口から窓側を見た室内](images/preview/interior.webp)](images/room/interior.png) | [![入口を下、窓を上にした平行投影図](images/preview/overhead.webp)](images/room/overhead.png) |
+| [室内 PNG · 2600 × 1900](images/room/interior.png) | [間取り PNG · 2200 × 2000](images/room/overhead.png) |
+
+Blender 4.1.1 で確認しています。ファイルを開いて **F12** を押すと室内を描画できます。真上から見るには、シーンプロパティのカメラを `Interior` から `Plan` に切り替え、出力サイズを 2200 × 2000 にしてください。
+
+広角画像では入口側の壁とドア、手前の棚・鉢植え・キャビネットを非表示にしています。配布ファイルにはすべて入っています。
+
+## とりにくアバターの四面図
+
+[![筋肉ニワトリの全身を同じ縮尺で並べた四面図](images/preview/avatar_4views.webp)](images/avatar_4views.png)
+
+左から **正面・左向き・背面・右向き**。描画用モデルを平行投影でレンダリングしました。
+
+[四面図の原寸PNG（3278 × 1800）](images/avatar_4views.png)　｜　[アバターの描画用モデル](output_render/muscle_chicken_combined.blend)
+
 ## 動画
 
 画像をクリックすると、元の画質の動画(mp4)を開けます。
@@ -25,6 +50,7 @@
 
 | やりたいこと | ファイル |
 |---|---|
+| 人物なしの部屋に自分のアバターを置く | [toriniku_room.blend](output_render/toriniku_room.blend) |
 | 配信ソフトでアバターとして使う | `output_game/muscle_chicken_lite.vrm` |
 | ゲームエンジンに読み込む | `output_game/muscle_chicken_lite.fbx` |
 | Blenderで開く・自分で動きを付ける | `output_game/muscle_chicken_lite.blend` |
@@ -46,7 +72,9 @@ output_game/
   muscle_chicken_lite.blend             配信・ゲーム用(ボーン・表情・筋肉シェイプ入り)
   muscle_chicken_lite.fbx               同じモデルのFBX
   muscle_chicken_lite.vrm               同じモデルのVRM(VRM 0.x・Tポーズ・揺れ物と輪郭線の設定入り)
+images/                                 部屋のレンダリングとアバターの四面図（PNG）、表示用の縮小版（WebP）
 output_render/
+  toriniku_room.blend                   人物なしの部屋（室内・真上のカメラ付き）
   muscle_chicken_combined.blend         描画用のベースモデル(色+線画)
   muscle_chicken_debut_combined.blend   筋肉ポーズの動き付き(1080×1920・30fps・300コマ)
   muscle_chicken_date_room.blend        お部屋デートの動き+部屋(1920×1080・30fps・450コマ)
